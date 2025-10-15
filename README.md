@@ -4,7 +4,7 @@
   <a href="https://anshumaan-garg.github.io/portfolio-anshumaan/">
     <img src="https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=react&logoColor=white" />
   </a>
-  <a href="mailto:anshumaan.garg001@gmail.com">
+  <a href="mailto:anshu.me.maan01@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/anshumaan-garg/">
