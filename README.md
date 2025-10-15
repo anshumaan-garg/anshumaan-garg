@@ -1,12 +1,9 @@
 
 
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
-  <h1 align="center">👋 Hi, I'm Anshumaan Garg</h1>
-  <h3 align="center">An AI Developer building intelligent, high-performance automation solutions.</h3>
-</div>
-
 <div align="center">
+  <a href="https://anshumaan-garg.github.io/portfolio-anshumaan/">
+    <img src="https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=react&logoColor=white" />
+  </a>
   <a href="mailto:anshumaan.garg001@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
@@ -20,6 +17,12 @@
 ### 👨‍💻 About Me
 
 I am an **AI Software Developer** from India with a passion for architecting cost-effective, low-latency AI solutions. I specialize in streamlining complex enterprise workflows, particularly in the ERP space, using cutting-edge technology.
+
+-   🌱 I’m currently learning advanced concepts in **Deep Learning, NLP, and Reinforcement Learning** through my PG Program at UT Austin.
+-   👯 I’m looking to collaborate on **open-source AI projects, especially those involving LLMOps and creative Agentic AI and Data science applications**.
+-   💬 Ask me about **RAG, LLMOps, multi-agent systems, and building cost-effective AI for enterprises**.
+-   📫 How to reach me: **anshumaan.garg001@gmail.com** or connect with me on LinkedIn!
+-   😄 Pronouns: **He/Him**
 
 -   🚀 Building and optimizing **Multi-Agent LLM Workflows** and **RAG systems**.
 -   💡 Drove a **40x reduction** in token costs and slashed latency by **85%** at Opkey.
@@ -100,22 +103,6 @@ I am an **AI Software Developer** from India with a passion for architecting cos
 
 ---
 
-### 📊 My GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=anshumaan-garg&show_icons=true&theme=radical" alt="Anshumaan's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anshumaan-garg&layout=compact&theme=radical" alt="Top Languages" />
-</p>
 
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
