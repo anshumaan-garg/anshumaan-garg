@@ -21,7 +21,7 @@ I am an **AI Software Developer** from India with a passion for architecting cos
 -   🌱 I’m currently learning advanced concepts in **Deep Learning, NLP, and Reinforcement Learning** through my PG Program at UT Austin.
 -   👯 I’m looking to collaborate on **open-source AI projects, especially those involving LLMOps and creative Agentic AI and Data science applications**.
 -   💬 Ask me about **RAG, LLMOps, multi-agent systems, and building cost-effective AI for enterprises**.
--   📫 How to reach me: **anshumaan.garg001@gmail.com** or connect with me on LinkedIn!
+-   📫 How to reach me: **anshu.me.maan01@gmail.com** or connect with me on LinkedIn!
 -   😄 Pronouns: **He/Him**
 
 -   🚀 Building and optimizing **Multi-Agent LLM Workflows** and **RAG systems**.
