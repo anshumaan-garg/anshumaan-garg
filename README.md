@@ -39,7 +39,7 @@ I am an **AI Software Developer** from India with a passion for architecting cos
 | **Spoken Languages** | `English(Fluent)` `Hindi(Native)` `Punjabi(Working Proficiency)` `German(A1)`                                 |
 | **Technical Languages**| `Python` `SQL`                                                                                              |
 | **AI/ML Frameworks**  | `Langchain` `LlamaIndex`                                                                                     |
-| **Web & APIs**        | `FastAPI` `Flask` `Postman`                                                                                  |
+| **Web & APIs**        | `FastAPI` `Postman`                                                                                  |
 | **Tools & Platforms** | `Docker` `Redis` `Qdrant` `Langfuse` `Ollama` `LM-Studio`                                                    |
 | **Core Skills**       | `Leadership` `Problem Solving` `Team Collaboration` `Critical Thinking`                                      |
 
